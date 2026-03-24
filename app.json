@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "ClassAlert",
+    "slug": "classalert",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0F172A"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.classalert.app"
+    },
+    "android": {
+      "package": "com.classalert.app"
+    },
+    "plugins": [
+      "expo-notifications",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ClassAlert needs photo access so you can upload timetable images."
+        }
+      ]
+    ]
+  }
+}
