@@ -4,14 +4,15 @@ import { colors, spacing } from '../constants/theme';
 
 type Props = {
   title: string;
-  message: string;
+  message?: string;
+  description?: string;
 };
 
-export function EmptyState({ title, message }: Props) {
+export function EmptyState({ title, message, description }: Props) {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>{title}</Text>
-      <Text style={styles.message}>{message}</Text>
+      <Text style={styles.message}>{description ?? message ?? ''}</Text>
     </View>
   );
 }

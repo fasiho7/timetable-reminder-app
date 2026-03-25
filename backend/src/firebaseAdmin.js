@@ -1,37 +1,125 @@
 const admin = require("firebase-admin");
 
-function createCredential() {
-  const projectId = process.env.FIREBASE_PROJECT_ID;
-  const clientEmail = process.env.FIREBASE_CLIENT_EMAIL;
-  const privateKey = process.env.FIREBASE_PRIVATE_KEY
-    ? process.env.FIREBASE_PRIVATE_KEY.replace(/\\n/g, "\n")
-    : undefined;
+const REQUIRED_FIREBASE_ENV_VARS = [
+  "FIREBASE_PROJECT_ID",
+  "FIREBASE_CLIENT_EMAIL",
+  "FIREBASE_PRIVATE_KEY"
+];
 
-  if (projectId && clientEmail && privateKey) {
-    return admin.credential.cert({
-      projectId,
-      clientEmail,
-      privateKey
-    });
+let app;
+let initAttempted = false;
+let initError = null;
+
+function getFirebaseConfig() {
+  return {
+    projectId: process.env.FIREBASE_PROJECT_ID,
+    clientEmail: process.env.FIREBASE_CLIENT_EMAIL,
+    privateKey: process.env.FIREBASE_PRIVATE_KEY?.replace(/\\n/g, "\n"),
+    storageBucket: process.env.FIREBASE_STORAGE_BUCKET
+  };
+}
+
+function getMissingFirebaseEnvVars() {
+  return REQUIRED_FIREBASE_ENV_VARS.filter((key) => !process.env[key]);
+}
+
+function hasFirebaseCredentials() {
+  return getMissingFirebaseEnvVars().length === 0;
+}
+
+function initializeFirebaseApp() {
+  if (app || initAttempted) {
+    return app || null;
   }
 
-  return admin.credential.applicationDefault();
+  initAttempted = true;
+
+  if (!hasFirebaseCredentials()) {
+    return null;
+  }
+
+  try {
+    const { projectId, clientEmail, privateKey, storageBucket } = getFirebaseConfig();
+
+    app = admin.apps.length
+      ? admin.app()
+      : admin.initializeApp({
+          credential: admin.credential.cert({
+            projectId,
+            clientEmail,
+            privateKey
+          }),
+          storageBucket
+        });
+  } catch (error) {
+    initError = error;
+    app = null;
+  }
+
+  return app;
 }
 
-if (!admin.apps.length) {
-  admin.initializeApp({
-    credential: createCredential(),
-    storageBucket: process.env.FIREBASE_STORAGE_BUCKET
-  });
+function getFirebaseStatus() {
+  const firebaseApp = initializeFirebaseApp();
+
+  if (firebaseApp) {
+    return {
+      configured: true,
+      ready: true,
+      reason: null
+    };
+  }
+
+  if (initError) {
+    return {
+      configured: true,
+      ready: false,
+      reason: initError.message
+    };
+  }
+
+  const missingEnvVars = getMissingFirebaseEnvVars();
+
+  return {
+    configured: missingEnvVars.length === 0,
+    ready: false,
+    reason: missingEnvVars.length
+      ? `Missing Firebase env vars: ${missingEnvVars.join(", ")}`
+      : "Firebase Admin is unavailable."
+  };
 }
 
-const db = admin.firestore();
-const messaging = admin.messaging();
-const storage = admin.storage().bucket();
+function getFirebaseAdminApp() {
+  return initializeFirebaseApp();
+}
+
+function getFirestore() {
+  return getFirebaseAdminApp() ? admin.firestore() : null;
+}
+
+function getMessaging() {
+  return getFirebaseAdminApp() ? admin.messaging() : null;
+}
+
+function getStorageBucket() {
+  const bucketName = process.env.FIREBASE_STORAGE_BUCKET;
+  return getFirebaseAdminApp() && bucketName ? admin.storage().bucket(bucketName) : null;
+}
+
+async function verifyIdToken(token) {
+  if (!getFirebaseAdminApp()) {
+    return null;
+  }
+
+  return admin.auth().verifyIdToken(token);
+}
 
 module.exports = {
   admin,
-  db,
-  messaging,
-  storage
+  getFirebaseAdminApp,
+  getFirebaseStatus,
+  getFirestore,
+  getMessaging,
+  getStorageBucket,
+  verifyIdToken
 };

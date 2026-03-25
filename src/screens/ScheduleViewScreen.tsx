@@ -29,7 +29,7 @@ export function ScheduleViewScreen() {
         />
       ) : (
         orderedDays().map((day) => {
-          const classes = sortClasses(schedule.weeklySchedule[day] ?? []);
+          const classes = sortClasses(schedule.weeklySchedule?.[day] ?? []);
 
           return (
             <View key={day} style={styles.section}>

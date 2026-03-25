@@ -8,6 +8,7 @@ export const colors = {
   textMuted: '#B7C8DD',
   primary: '#4FD1C5',
   primaryDark: '#139A8F',
+  accent: '#3B82F6',
   danger: '#FB7185',
   warning: '#FBBF24',
   success: '#34D399',
@@ -27,4 +28,12 @@ export const radii = {
   md: 16,
   lg: 24,
   pill: 999,
+};
+
+export const dayOrder = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'] as const;
+
+export const theme = {
+  colors,
+  radius: radii,
+  spacing: (multiplier = 1) => 8 * multiplier,
 };

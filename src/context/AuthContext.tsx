@@ -15,6 +15,8 @@ type AuthContextValue = {
   loading: boolean;
   signIn: (email: string, password: string) => Promise<void>;
   signUp: (email: string, password: string) => Promise<void>;
+  login: (email: string, password: string) => Promise<void>;
+  register: (email: string, password: string) => Promise<void>;
   logOut: () => Promise<void>;
 };
 
@@ -41,6 +43,22 @@ export function AuthProvider({ children }: PropsWithChildren) {
         await signInWithEmailAndPassword(auth, email.trim(), password);
       },
       signUp: async (email, password) => {
+        const credential = await createUserWithEmailAndPassword(auth, email.trim(), password);
+        await setDoc(
+          doc(db, 'users', credential.user.uid),
+          {
+            email: credential.user.email,
+            reminderMinutes: 15,
+            notificationsEnabled: true,
+            updatedAt: serverTimestamp(),
+          },
+          { merge: true }
+        );
+      },
+      login: async (email, password) => {
+        await signInWithEmailAndPassword(auth, email.trim(), password);
+      },
+      register: async (email, password) => {
         const credential = await createUserWithEmailAndPassword(auth, email.trim(), password);
         await setDoc(
           doc(db, 'users', credential.user.uid),

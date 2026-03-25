@@ -73,23 +73,38 @@ The backend defaults to `http://localhost:4000`.
 
 ### Root `.env`
 
+Required:
+
 - `EXPO_PUBLIC_FIREBASE_API_KEY`
 - `EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN`
 - `EXPO_PUBLIC_FIREBASE_PROJECT_ID`
 - `EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET`
 - `EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID`
 - `EXPO_PUBLIC_FIREBASE_APP_ID`
-- `EXPO_PUBLIC_FIREBASE_MEASUREMENT_ID`
 - `EXPO_PUBLIC_BACKEND_URL`
+
+Optional:
+
+- `EXPO_PUBLIC_FIREBASE_MEASUREMENT_ID` for Firebase Analytics-enabled web builds
 
 ### `backend/.env`
 
-- `PORT`
+Required for local backend startup and Vercel:
+
 - `FIREBASE_PROJECT_ID`
 - `FIREBASE_CLIENT_EMAIL`
 - `FIREBASE_PRIVATE_KEY`
 - `FIREBASE_STORAGE_BUCKET`
-- `GOOGLE_APPLICATION_CREDENTIALS`
+
+Optional:
+
+- `PORT` for local development only. Vercel injects its own runtime port.
+- `GOOGLE_CLOUD_PROJECT_ID`
+- `GOOGLE_CLOUD_CLIENT_EMAIL`
+- `GOOGLE_CLOUD_PRIVATE_KEY`
+- `CRON_SECRET` to protect the reminder runner endpoint. Strongly recommended for Vercel.
+
+The Google Cloud Vision variables are optional because the backend falls back to the Firebase service account when separate Vision credentials are not supplied.
 
 ## Firebase Configuration Checklist
 
@@ -105,7 +120,21 @@ The backend defaults to `http://localhost:4000`.
 
 1. Enable the Vision API in Google Cloud.
 2. Create a service account with Vision access.
-3. Point `GOOGLE_APPLICATION_CREDENTIALS` in `backend/.env` to that JSON file.
+3. Copy the Vision service account values into `GOOGLE_CLOUD_PROJECT_ID`, `GOOGLE_CLOUD_CLIENT_EMAIL`, and `GOOGLE_CLOUD_PRIVATE_KEY` if you do not want to reuse the Firebase Admin service account.
+
+## Vercel Deployment
+
+1. Create a Vercel project with `backend/` set as the Root Directory.
+2. Add the required Firebase Admin variables from `backend/.env.example` in the Vercel project settings.
+3. Add `CRON_SECRET` in Vercel so the scheduled reminder endpoint is protected.
+4. Deploy with the included `backend/vercel.json`. It rewrites requests into the Express function and schedules `/api/reminders/run`.
+5. Update the frontend `EXPO_PUBLIC_BACKEND_URL` to your deployed Vercel domain.
+
+Notes:
+
+- The Vercel deployment is for the Node backend only. The Expo app still runs separately through Expo or native builds.
+- The scheduled reminder route uses Vercel Cron Jobs. Per-minute schedules such as `* * * * *` require a Vercel Pro or Enterprise plan. Hobby projects are limited to daily cron execution.
+- If you stay on Hobby, deploy the API on Vercel and run reminder delivery from another scheduler or worker process instead of the included per-minute cron.
 
 ## How The Flow Works
 

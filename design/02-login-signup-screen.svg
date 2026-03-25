@@ -1,0 +1,42 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="35" y1="18" x2="363" y2="830" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#09172C"/>
+      <stop offset="1" stop-color="#071120"/>
+    </linearGradient>
+    <filter id="softShadow" x="24" y="174" width="342" height="436" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0.0235294 0 0 0 0 0.0862745 0 0 0 0.36 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="390" height="844" fill="url(#bg)"/>
+  <circle cx="316" cy="124" r="158" fill="#163056" fill-opacity="0.64"/>
+  <text x="32" y="86" fill="#7FB0FF" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">WELCOME BACK</text>
+  <text x="32" y="130" fill="#F8FBFF" font-size="30" font-weight="700" font-family="Sora, Arial, sans-serif">Sign in to keep your</text>
+  <text x="32" y="166" fill="#F8FBFF" font-size="30" font-weight="700" font-family="Sora, Arial, sans-serif">classes on track.</text>
+  <text x="32" y="198" fill="#A9B7D0" font-size="15" font-weight="500" font-family="Manrope, Arial, sans-serif">Built for fast timetable access between lectures, labs,</text>
+  <text x="32" y="220" fill="#A9B7D0" font-size="15" font-weight="500" font-family="Manrope, Arial, sans-serif">and busy campus days.</text>
+  <g filter="url(#softShadow)">
+    <rect x="30" y="192" width="330" height="364" rx="28" fill="#0E1A2F" stroke="#223654"/>
+  </g>
+  <rect x="54" y="224" width="282" height="48" rx="16" fill="#081426" stroke="#223654"/>
+  <rect x="58" y="228" width="136" height="40" rx="14" fill="#3B82F6"/>
+  <text x="126" y="253" fill="#F8FBFF" font-size="15" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Log In</text>
+  <text x="262" y="253" fill="#A9B7D0" font-size="15" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Sign Up</text>
+  <text x="54" y="315" fill="#A9B7D0" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">UNIVERSITY EMAIL</text>
+  <rect x="54" y="329" width="282" height="64" rx="18" fill="#12233F" stroke="#264166"/>
+  <text x="74" y="368" fill="#F8FBFF" font-size="16" font-weight="500" font-family="Manrope, Arial, sans-serif">student@university.edu.pk</text>
+  <text x="54" y="431" fill="#A9B7D0" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">PASSWORD</text>
+  <rect x="54" y="445" width="282" height="64" rx="18" fill="#12233F" stroke="#264166"/>
+  <text x="74" y="484" fill="#F8FBFF" font-size="16" font-weight="500" font-family="Manrope, Arial, sans-serif">..............</text>
+  <text x="268" y="538" fill="#7FB0FF" font-size="14" font-weight="700" font-family="Manrope, Arial, sans-serif">Forgot password?</text>
+  <rect x="54" y="579" width="282" height="58" rx="18" fill="#3B82F6"/>
+  <text x="195" y="615" fill="#F8FBFF" font-size="17" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Continue</text>
+  <text x="195" y="681" fill="#7D93B7" font-size="13" font-weight="600" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Secure Firebase email authentication</text>
+</svg>
+

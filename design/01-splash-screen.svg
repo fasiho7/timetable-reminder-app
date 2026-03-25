@@ -1,0 +1,42 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="36" y1="24" x2="354" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1730"/>
+      <stop offset="1" stop-color="#071120"/>
+    </linearGradient>
+    <linearGradient id="card" x1="72" y1="120" x2="313" y2="652" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#15335D"/>
+      <stop offset="1" stop-color="#0E1A2F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(284 173) rotate(132.612) scale(231.087)">
+      <stop stop-color="#3B82F6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="27" y="99" width="336" height="566" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0.0196078 0 0 0 0 0.0705882 0 0 0 0.34 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="390" height="844" fill="url(#bg)"/>
+  <circle cx="309" cy="162" r="180" fill="url(#glow)"/>
+  <circle cx="86" cy="738" r="154" fill="#153056" fill-opacity="0.42"/>
+  <g filter="url(#shadow)">
+    <rect x="63" y="135" width="264" height="494" rx="32" fill="url(#card)" stroke="#223654"/>
+  </g>
+  <rect x="115" y="185" width="160" height="160" rx="38" fill="#0C1A31" stroke="#2D4C78"/>
+  <circle cx="195" cy="265" r="52" fill="#3B82F6" fill-opacity="0.15"/>
+  <rect x="154" y="222" width="82" height="82" rx="24" fill="#3B82F6"/>
+  <path d="M173 263.5L189.5 280L218 251.5" stroke="#F8FBFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="195" y="408" fill="#F8FBFF" font-size="34" font-weight="700" text-anchor="middle" font-family="Sora, Arial, sans-serif">ClassAlert</text>
+  <text x="195" y="449" fill="#A9B7D0" font-size="16" font-weight="500" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Your smart university timetable companion</text>
+  <text x="195" y="480" fill="#A9B7D0" font-size="16" font-weight="500" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Upload once. Stay ready for every class.</text>
+  <rect x="95" y="530" width="200" height="58" rx="18" fill="#3B82F6"/>
+  <text x="195" y="566" fill="#F8FBFF" font-size="17" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Get Started</text>
+  <text x="195" y="724" fill="#7D93B7" font-size="12" font-weight="600" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Built for organized student life</text>
+</svg>
+

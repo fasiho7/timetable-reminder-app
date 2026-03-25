@@ -1,0 +1,56 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="44" y1="18" x2="336" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1730"/>
+      <stop offset="1" stop-color="#071120"/>
+    </linearGradient>
+    <filter id="cardShadow" x="18" y="140" width="354" height="198" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="14"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0.0235294 0 0 0 0 0.0862745 0 0 0 0.36 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="390" height="844" fill="url(#bg)"/>
+  <circle cx="325" cy="132" r="150" fill="#163056" fill-opacity="0.55"/>
+  <text x="28" y="66" fill="#7FB0FF" font-size="12" font-weight="700" font-family="Manrope, Arial, sans-serif">TODAY, MONDAY</text>
+  <text x="28" y="108" fill="#F8FBFF" font-size="30" font-weight="700" font-family="Sora, Arial, sans-serif">Your classes</text>
+  <rect x="298" y="54" width="64" height="36" rx="14" fill="#0E1A2F" stroke="#24405E"/>
+  <text x="330" y="77" fill="#F8FBFF" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Fasih</text>
+  <g filter="url(#cardShadow)">
+    <rect x="28" y="168" width="334" height="142" rx="28" fill="#10203A" stroke="#234062"/>
+  </g>
+  <text x="52" y="202" fill="#A9B7D0" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">NEXT CLASS</text>
+  <text x="52" y="246" fill="#F8FBFF" font-size="26" font-weight="700" font-family="Sora, Arial, sans-serif">Data Structures</text>
+  <text x="52" y="274" fill="#A9B7D0" font-size="15" font-weight="500" font-family="Manrope, Arial, sans-serif">9:00 AM - 10:30 AM   |   Room CS-12</text>
+  <rect x="52" y="286" width="116" height="34" rx="12" fill="#3B82F6" fill-opacity="0.16"/>
+  <text x="110" y="308" fill="#7FB0FF" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Reminder in 30m</text>
+  <text x="28" y="368" fill="#F8FBFF" font-size="18" font-weight="700" font-family="Sora, Arial, sans-serif">Today's Lineup</text>
+  <rect x="28" y="396" width="334" height="92" rx="22" fill="#0E1A2F" stroke="#223654"/>
+  <rect x="44" y="414" width="82" height="54" rx="16" fill="#143255"/>
+  <text x="85" y="438" fill="#7FB0FF" font-size="12" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">10:45 AM</text>
+  <text x="85" y="456" fill="#7FB0FF" font-size="12" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">12:15 PM</text>
+  <text x="144" y="431" fill="#F8FBFF" font-size="17" font-weight="700" font-family="Sora, Arial, sans-serif">Applied Physics</text>
+  <text x="144" y="457" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">Lab 4, Engineering Block</text>
+  <rect x="28" y="504" width="334" height="92" rx="22" fill="#0E1A2F" stroke="#223654"/>
+  <rect x="44" y="522" width="82" height="54" rx="16" fill="#143255"/>
+  <text x="85" y="546" fill="#7FB0FF" font-size="12" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">1:00 PM</text>
+  <text x="85" y="564" fill="#7FB0FF" font-size="12" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">2:30 PM</text>
+  <text x="144" y="539" fill="#F8FBFF" font-size="17" font-weight="700" font-family="Sora, Arial, sans-serif">Islamic Studies</text>
+  <text x="144" y="565" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">Humanities Hall, Room 7</text>
+  <rect x="28" y="612" width="334" height="92" rx="22" fill="#0E1A2F" stroke="#223654"/>
+  <rect x="44" y="630" width="82" height="54" rx="16" fill="#143255"/>
+  <text x="85" y="654" fill="#7FB0FF" font-size="12" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">3:00 PM</text>
+  <text x="85" y="672" fill="#7FB0FF" font-size="12" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">4:00 PM</text>
+  <text x="144" y="647" fill="#F8FBFF" font-size="17" font-weight="700" font-family="Sora, Arial, sans-serif">Calculus II</text>
+  <text x="144" y="673" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">Math Department, Room 203</text>
+  <rect x="47" y="771" width="296" height="56" rx="20" fill="#0E1A2F" stroke="#223654"/>
+  <text x="83" y="806" fill="#7FB0FF" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Home</text>
+  <text x="158" y="806" fill="#7D93B7" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Upload</text>
+  <text x="235" y="806" fill="#7D93B7" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Schedule</text>
+  <text x="310" y="806" fill="#7D93B7" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Settings</text>
+</svg>
+

@@ -23,6 +23,8 @@ export function SettingsScreen() {
     return <LoadingState />;
   }
 
+  const currentUser = user;
+
   async function updateSettings(nextValues: Partial<typeof settings>) {
     try {
       setSaving(true);
@@ -31,11 +33,11 @@ export function SettingsScreen() {
       }
 
       await setDoc(
-        doc(db, 'users', user.uid),
+        doc(db, 'users', currentUser.uid),
         {
           ...settings,
           ...nextValues,
-          email: user.email,
+          email: currentUser.email,
           updatedAt: serverTimestamp(),
         },
         { merge: true }
@@ -85,7 +87,7 @@ export function SettingsScreen() {
         </View>
       </SectionCard>
 
-      <SectionCard title="Account" subtitle={user.email ?? 'Signed in'}>
+      <SectionCard title="Account" subtitle={currentUser.email ?? 'Signed in'}>
         <Button label="Sign Out" onPress={logOut} variant="danger" />
       </SectionCard>
     </Screen>

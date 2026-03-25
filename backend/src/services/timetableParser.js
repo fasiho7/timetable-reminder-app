@@ -1,20 +1,8 @@
-const vision = require('@google-cloud/vision');
-
-const WEEK_DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+const WEEK_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const defaultSettings = {
   reminderMinutes: 15,
-  notificationsEnabled: true,
+  notificationsEnabled: true
 };
-
-let visionClient;
-
-function getVisionClient() {
-  if (!visionClient) {
-    visionClient = new vision.ImageAnnotatorClient();
-  }
-
-  return visionClient;
-}
 
 function normalizeDay(value) {
   const lookup = value.trim().toLowerCase().slice(0, 3);
@@ -22,8 +10,13 @@ function normalizeDay(value) {
   return match || null;
 }
 
-function parseScheduleFromText(text) {
-  const dayMap = Object.fromEntries(WEEK_DAYS.map((day) => [day, { day, classes: [] }]));
+function buildEmptyWeeklySchedule() {
+  return Object.fromEntries(WEEK_DAYS.map((day) => [day, []]));
+}
+
+function parseTimetable(text) {
+  const weeklySchedule = buildEmptyWeeklySchedule();
+  const flatClasses = [];
   const lines = text
     .split(/\r?\n/)
     .map((line) => line.trim())
@@ -42,41 +35,51 @@ function parseScheduleFromText(text) {
       return;
     }
 
-    dayMap[day].classes.push({
+    const startTime = match[2].padStart(5, "0");
+    const endTime = match[3].padStart(5, "0");
+    const classItem = {
       id: `${day}-${index}`,
-      startTime: match[2].padStart(5, '0'),
-      endTime: match[3].padStart(5, '0'),
-      course: match[4].trim(),
-      location: match[5]?.trim() || 'TBA',
-      instructor: match[6]?.trim() || undefined,
-    });
+      day,
+      subject: match[4].trim(),
+      room: match[5]?.trim() || "TBA",
+      startTime,
+      endTime,
+      timeLabel: `${startTime} - ${endTime}`,
+      notes: match[6]?.trim() || undefined
+    };
+
+    weeklySchedule[day].push(classItem);
+    flatClasses.push(classItem);
   });
 
-  return WEEK_DAYS.map((day) => dayMap[day]);
-}
-
-async function extractTextFromImage(buffer) {
-  const [result] = await getVisionClient().textDetection({ image: { content: buffer } });
-  return result.fullTextAnnotation?.text || result.textAnnotations?.[0]?.description || '';
+  return {
+    weeklySchedule,
+    flatClasses
+  };
 }
 
 async function parseTimetableFromImage(buffer) {
-  const extractedText = await extractTextFromImage(buffer);
-  if (!extractedText) {
-    const error = new Error('No timetable text could be extracted from the uploaded image.');
+  const { extractTimetableText } = require("./visionService");
+  const rawText = await extractTimetableText(buffer);
+
+  if (!rawText) {
+    const error = new Error("No timetable text could be extracted from the uploaded image.");
     error.statusCode = 422;
     throw error;
   }
 
-  const days = parseScheduleFromText(extractedText);
+  const { weeklySchedule, flatClasses } = parseTimetable(rawText);
 
   return {
-    extractedText,
-    schedule: { days },
-    settings: defaultSettings,
+    rawText,
+    weeklySchedule,
+    flatClasses,
+    settings: defaultSettings
   };
 }
 
 module.exports = {
-  parseTimetableFromImage,
+  buildEmptyWeeklySchedule,
+  parseTimetable,
+  parseTimetableFromImage
 };

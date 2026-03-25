@@ -34,5 +34,5 @@ export function formatLastUpdated(value?: string) {
 }
 
 export function orderedDays() {
-  return dayOrder as DayName[];
+  return [...dayOrder] as DayName[];
 }

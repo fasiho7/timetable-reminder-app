@@ -1,7 +1,7 @@
 const cron = require("node-cron");
 const { DateTime } = require("luxon");
 
-const { db, messaging } = require("../firebaseAdmin");
+const { getFirebaseStatus, getFirestore, getMessaging } = require("../firebaseAdmin");
 const { getReminderMoment } = require("../utils/time");
 
 function createReminderId(uid, classItem, leadMinutes, dateLabel) {
@@ -10,7 +10,18 @@ function createReminderId(uid, classItem, leadMinutes, dateLabel) {
 }
 
 async function sendDueReminders() {
+  const db = getFirestore();
+  const messaging = getMessaging();
+
+  if (!db || !messaging) {
+    return {
+      skipped: true,
+      reason: getFirebaseStatus().reason
+    };
+  }
+
   const schedulesSnapshot = await db.collection("schedules").get();
+  let deliveredCount = 0;
 
   for (const scheduleDoc of schedulesSnapshot.docs) {
     const uid = scheduleDoc.id;
@@ -23,7 +34,7 @@ async function sendDueReminders() {
 
     const userData = userSnapshot.data();
     const timezone = userData.timezone || "UTC";
-    const leadMinutes = Number(userData.notificationLeadTime || 15);
+    const leadMinutes = Number(userData.reminderMinutes ?? userData.notificationLeadTime ?? 15);
     const now = DateTime.now().setZone(timezone);
     const todayName = now.toFormat("cccc");
     const todaysClasses = schedule.weeklySchedule?.[todayName] || [];
@@ -83,11 +94,23 @@ async function sendDueReminders() {
         leadMinutes,
         sentAt: new Date().toISOString()
       });
+
+      deliveredCount += 1;
     }
   }
+
+  return {
+    skipped: false,
+    deliveredCount
+  };
 }
 
 function startReminderScheduler() {
+  if (!getFirestore() || !getMessaging()) {
+    console.warn("Reminder scheduler disabled because Firebase credentials are not configured.");
+    return null;
+  }
+
   cron.schedule("* * * * *", async () => {
     try {
       await sendDueReminders();
@@ -98,5 +121,6 @@ function startReminderScheduler() {
 }
 
 module.exports = {
+  sendDueReminders,
   startReminderScheduler
 };

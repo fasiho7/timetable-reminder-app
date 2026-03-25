@@ -1,25 +1,46 @@
-const express = require('express');
+const express = require("express");
 
-const { getFirestore } = require('../services/firebaseAdmin');
+const { requireAuth } = require("../middleware/auth");
+const { getFirebaseStatus, getFirestore } = require("../services/firebaseAdmin");
 
 const deviceRouter = express.Router();
 
-deviceRouter.post('/register', async (req, res, next) => {
+deviceRouter.post("/register", requireAuth, async (req, res, next) => {
   try {
-    const { uid, token, platform, reminderMinutes } = req.body;
+    const { token, platform, reminderMinutes } = req.body;
+    const uid = req.user?.uid;
 
     if (!uid || !token) {
-      return res.status(400).json({ message: 'uid and token are required.' });
+      return res.status(400).json({ message: "Authenticated uid and token are required." });
     }
 
     const db = getFirestore();
-    await db.collection('users').doc(uid).set(
+    const timestamp = new Date().toISOString();
+
+    if (!db) {
+      return res.json({
+        ok: true,
+        persisted: false,
+        mode: "degraded",
+        warning: getFirebaseStatus().reason
+      });
+    }
+
+    await db.collection("users").doc(uid).set(
       {
         deviceToken: token,
-        devicePlatform: platform || 'unknown',
-        reminderMinutes: reminderMinutes || 15,
+        devicePlatform: platform || "unknown",
+        reminderMinutes: Number(reminderMinutes) || 15,
         notificationsEnabled: true,
-        updatedAt: new Date().toISOString(),
+        updatedAt: timestamp
+      },
+      { merge: true }
+    );
+
+    await db.collection("users").doc(uid).collection("deviceTokens").doc(token).set(
+      {
+        platform: platform || "unknown",
+        updatedAt: timestamp
       },
       { merge: true }
     );

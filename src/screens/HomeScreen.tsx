@@ -28,7 +28,7 @@ export function HomeScreen() {
         <Text style={styles.kicker}>Today</Text>
         <Text style={styles.heading}>{todayName}</Text>
         <Text style={styles.subheading}>
-          {today?.classes.length ? 'Your live class plan from Firestore.' : 'Upload a timetable to populate today's agenda.'}
+          {today?.classes.length ? 'Your live class plan from Firestore.' : "Upload a timetable to populate today's agenda."}
         </Text>
       </View>
 

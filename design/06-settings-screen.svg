@@ -1,0 +1,42 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="42" y1="0" x2="336" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#09172C"/>
+      <stop offset="1" stop-color="#071120"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="url(#bg)"/>
+  <circle cx="314" cy="104" r="145" fill="#163056" fill-opacity="0.58"/>
+  <text x="28" y="68" fill="#F8FBFF" font-size="29" font-weight="700" font-family="Sora, Arial, sans-serif">Settings</text>
+  <text x="28" y="96" fill="#A9B7D0" font-size="15" font-weight="500" font-family="Manrope, Arial, sans-serif">Fine-tune reminders for your daily routine.</text>
+  <rect x="28" y="136" width="334" height="122" rx="26" fill="#0E1A2F" stroke="#223654"/>
+  <text x="48" y="168" fill="#7FB0FF" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">ACCOUNT</text>
+  <text x="48" y="206" fill="#F8FBFF" font-size="18" font-weight="700" font-family="Sora, Arial, sans-serif">Fasih Ahmed</text>
+  <text x="48" y="232" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">student@university.edu.pk</text>
+  <rect x="285" y="182" width="57" height="28" rx="14" fill="#143255"/>
+  <text x="313.5" y="200" fill="#7FB0FF" font-size="12" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Active</text>
+  <rect x="28" y="282" width="334" height="284" rx="26" fill="#0E1A2F" stroke="#223654"/>
+  <text x="48" y="316" fill="#7FB0FF" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">REMINDER TIMING</text>
+  <text x="48" y="348" fill="#F8FBFF" font-size="20" font-weight="700" font-family="Sora, Arial, sans-serif">Choose when to be notified</text>
+  <text x="48" y="373" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">Pick the reminder window that suits your campus commute.</text>
+  <rect x="48" y="404" width="294" height="54" rx="18" fill="#3B82F6"/>
+  <circle cx="78" cy="431" r="9" fill="#F8FBFF"/>
+  <text x="102" y="437" fill="#F8FBFF" font-size="16" font-weight="700" font-family="Manrope, Arial, sans-serif">15 minutes before class</text>
+  <rect x="48" y="470" width="294" height="54" rx="18" fill="#12233F" stroke="#264166"/>
+  <circle cx="78" cy="497" r="9" stroke="#7D93B7" stroke-width="2"/>
+  <text x="102" y="503" fill="#F8FBFF" font-size="16" font-weight="700" font-family="Manrope, Arial, sans-serif">30 minutes before class</text>
+  <rect x="48" y="536" width="294" height="54" rx="18" fill="#12233F" stroke="#264166"/>
+  <circle cx="78" cy="563" r="9" stroke="#7D93B7" stroke-width="2"/>
+  <text x="102" y="569" fill="#F8FBFF" font-size="16" font-weight="700" font-family="Manrope, Arial, sans-serif">60 minutes before class</text>
+  <rect x="28" y="590" width="334" height="124" rx="26" fill="#0E1A2F" stroke="#223654"/>
+  <text x="48" y="623" fill="#7FB0FF" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">NOTIFICATION STATUS</text>
+  <text x="48" y="659" fill="#F8FBFF" font-size="18" font-weight="700" font-family="Sora, Arial, sans-serif">Push reminders enabled</text>
+  <text x="48" y="685" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">ClassAlert will send reminders before every saved lecture.</text>
+  <rect x="292" y="646" width="50" height="28" rx="14" fill="#22C55E"/>
+  <circle cx="324" cy="660" r="10" fill="#F8FBFF"/>
+  <rect x="47" y="771" width="296" height="56" rx="20" fill="#0E1A2F" stroke="#223654"/>
+  <text x="83" y="806" fill="#7D93B7" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Home</text>
+  <text x="158" y="806" fill="#7D93B7" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Upload</text>
+  <text x="235" y="806" fill="#7D93B7" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Schedule</text>
+  <text x="310" y="806" fill="#7FB0FF" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Settings</text>
+</svg>

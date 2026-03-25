@@ -25,6 +25,7 @@ export type DaySchedule = {
 export type ScheduleDocument = {
   uid: string;
   days: DaySchedule[];
+  weeklySchedule?: Record<Weekday, import('../types').ClassItem[]>;
   sourceImageUrl?: string;
   sourceFilePath?: string;
   updatedAt?: string;

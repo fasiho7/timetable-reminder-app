@@ -1,0 +1,51 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="35" y1="0" x2="350" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#09172C"/>
+      <stop offset="1" stop-color="#071120"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="url(#bg)"/>
+  <circle cx="322" cy="112" r="145" fill="#143255" fill-opacity="0.58"/>
+  <text x="28" y="68" fill="#F8FBFF" font-size="29" font-weight="700" font-family="Sora, Arial, sans-serif">Weekly schedule</text>
+  <text x="28" y="96" fill="#A9B7D0" font-size="15" font-weight="500" font-family="Manrope, Arial, sans-serif">A clean view of all your classes this week.</text>
+  <rect x="28" y="132" width="334" height="102" rx="24" fill="#0E1A2F" stroke="#223654"/>
+  <text x="48" y="164" fill="#7FB0FF" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">MONDAY</text>
+  <rect x="48" y="180" width="12" height="12" rx="6" fill="#3B82F6"/>
+  <text x="72" y="191" fill="#F8FBFF" font-size="15" font-weight="700" font-family="Manrope, Arial, sans-serif">Data Structures</text>
+  <text x="48" y="215" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">9:00 AM - 10:30 AM   |   Room CS-12</text>
+  <text x="218" y="164" fill="#7FB0FF" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">TUESDAY</text>
+  <rect x="218" y="180" width="12" height="12" rx="6" fill="#60A5FA"/>
+  <text x="242" y="191" fill="#F8FBFF" font-size="15" font-weight="700" font-family="Manrope, Arial, sans-serif">Calculus II</text>
+  <text x="218" y="215" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">11:00 AM - 12:30 PM</text>
+  <rect x="28" y="252" width="334" height="126" rx="24" fill="#0E1A2F" stroke="#223654"/>
+  <text x="48" y="284" fill="#7FB0FF" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">WEDNESDAY</text>
+  <rect x="48" y="300" width="12" height="12" rx="6" fill="#22C55E"/>
+  <text x="72" y="311" fill="#F8FBFF" font-size="15" font-weight="700" font-family="Manrope, Arial, sans-serif">Applied Physics Lab</text>
+  <text x="48" y="335" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">10:45 AM - 12:15 PM   |   Engineering Lab 4</text>
+  <rect x="48" y="346" width="12" height="12" rx="6" fill="#F59E0B"/>
+  <text x="72" y="357" fill="#F8FBFF" font-size="15" font-weight="700" font-family="Manrope, Arial, sans-serif">Islamic Studies</text>
+  <text x="48" y="381" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">1:00 PM - 2:30 PM   |   Humanities Hall</text>
+  <rect x="28" y="396" width="334" height="126" rx="24" fill="#0E1A2F" stroke="#223654"/>
+  <text x="48" y="428" fill="#7FB0FF" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">THURSDAY</text>
+  <rect x="48" y="444" width="12" height="12" rx="6" fill="#3B82F6"/>
+  <text x="72" y="455" fill="#F8FBFF" font-size="15" font-weight="700" font-family="Manrope, Arial, sans-serif">Database Systems</text>
+  <text x="48" y="479" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">9:30 AM - 11:00 AM   |   Software Block</text>
+  <rect x="48" y="490" width="12" height="12" rx="6" fill="#60A5FA"/>
+  <text x="72" y="501" fill="#F8FBFF" font-size="15" font-weight="700" font-family="Manrope, Arial, sans-serif">Communication Skills</text>
+  <text x="48" y="525" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">12:00 PM - 1:00 PM   |   Lecture Hall 2</text>
+  <rect x="28" y="540" width="334" height="126" rx="24" fill="#0E1A2F" stroke="#223654"/>
+  <text x="48" y="572" fill="#7FB0FF" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">FRIDAY</text>
+  <rect x="48" y="588" width="12" height="12" rx="6" fill="#22C55E"/>
+  <text x="72" y="599" fill="#F8FBFF" font-size="15" font-weight="700" font-family="Manrope, Arial, sans-serif">Operating Systems</text>
+  <text x="48" y="623" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">8:30 AM - 10:00 AM   |   Room IT-5</text>
+  <rect x="48" y="634" width="12" height="12" rx="6" fill="#F59E0B"/>
+  <text x="72" y="645" fill="#F8FBFF" font-size="15" font-weight="700" font-family="Manrope, Arial, sans-serif">Pakistan Studies</text>
+  <text x="48" y="669" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">11:30 AM - 12:30 PM   |   Arts Block</text>
+  <rect x="47" y="771" width="296" height="56" rx="20" fill="#0E1A2F" stroke="#223654"/>
+  <text x="83" y="806" fill="#7D93B7" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Home</text>
+  <text x="158" y="806" fill="#7D93B7" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Upload</text>
+  <text x="235" y="806" fill="#7FB0FF" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Schedule</text>
+  <text x="310" y="806" fill="#7D93B7" font-size="13" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Settings</text>
+</svg>
+

@@ -1,0 +1,35 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="0" x2="353" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#09172C"/>
+      <stop offset="1" stop-color="#071120"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="844" fill="url(#bg)"/>
+  <circle cx="319" cy="132" r="152" fill="#163056" fill-opacity="0.58"/>
+  <text x="28" y="70" fill="#F8FBFF" font-size="29" font-weight="700" font-family="Sora, Arial, sans-serif">Upload timetable</text>
+  <text x="28" y="98" fill="#A9B7D0" font-size="15" font-weight="500" font-family="Manrope, Arial, sans-serif">Pick a clear screenshot or timetable photo.</text>
+  <rect x="28" y="136" width="334" height="294" rx="28" fill="#0E1A2F" stroke="#223654"/>
+  <rect x="50" y="160" width="290" height="186" rx="22" fill="#12233F" stroke="#27456E" stroke-dasharray="7 7"/>
+  <rect x="152" y="214" width="86" height="86" rx="28" fill="#3B82F6" fill-opacity="0.14"/>
+  <path d="M176 255H214" stroke="#7FB0FF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M195 236V274" stroke="#7FB0FF" stroke-width="8" stroke-linecap="round"/>
+  <text x="195" y="328" fill="#F8FBFF" font-size="19" font-weight="700" text-anchor="middle" font-family="Sora, Arial, sans-serif">Choose image from gallery</text>
+  <text x="195" y="353" fill="#A9B7D0" font-size="14" font-weight="500" text-anchor="middle" font-family="Manrope, Arial, sans-serif">PNG, JPG or timetable screenshot</text>
+  <rect x="50" y="372" width="290" height="40" rx="14" fill="#3B82F6"/>
+  <text x="195" y="397" fill="#F8FBFF" font-size="15" font-weight="700" text-anchor="middle" font-family="Manrope, Arial, sans-serif">Pick Image</text>
+  <text x="28" y="478" fill="#F8FBFF" font-size="18" font-weight="700" font-family="Sora, Arial, sans-serif">OCR processing</text>
+  <rect x="28" y="500" width="334" height="126" rx="24" fill="#0E1A2F" stroke="#223654"/>
+  <rect x="48" y="522" width="230" height="10" rx="5" fill="#12233F"/>
+  <rect x="48" y="522" width="168" height="10" rx="5" fill="#3B82F6"/>
+  <text x="292" y="531" fill="#7FB0FF" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">68%</text>
+  <text x="48" y="565" fill="#F8FBFF" font-size="17" font-weight="700" font-family="Sora, Arial, sans-serif">Reading timetable text</text>
+  <text x="48" y="591" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">Google Vision is extracting day, time, subject,</text>
+  <text x="48" y="612" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">and room information from your image.</text>
+  <text x="28" y="678" fill="#F8FBFF" font-size="18" font-weight="700" font-family="Sora, Arial, sans-serif">Tips for better results</text>
+  <rect x="28" y="699" width="334" height="93" rx="24" fill="#0E1A2F" stroke="#223654"/>
+  <text x="48" y="728" fill="#7FB0FF" font-size="13" font-weight="700" font-family="Manrope, Arial, sans-serif">BEST IMAGE PRACTICES</text>
+  <text x="48" y="755" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">Use a straight screenshot, keep text visible, and avoid</text>
+  <text x="48" y="776" fill="#A9B7D0" font-size="14" font-weight="500" font-family="Manrope, Arial, sans-serif">cropping the day or time labels.</text>
+</svg>
+
